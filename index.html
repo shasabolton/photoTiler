@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- 
+      This is an HTML comment
+      You can write text in a comment and the content won't be visible in the page
+    -->
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="https://glitch.com/favicon.ico" />
+
+    <!--
+      This is the page head - it contains info the browser uses
+      Like the title, which appears on the browser tab but not inside the page
+      Further down you'll see the content that displays in the page
+    -->
+    <title>Hello World!</title>
+
+    <!-- The website stylesheet -->
+    <link rel="stylesheet" href="/style.css" />
+
+    <!-- The website JavaScript file -->
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <div id = params>
+      width:<input id = "widthInput" type = "number" value = 297></input>
+      height:<input id = "heightInput" type = "number"value = 210></input>
+      cols:<input id = "colsInput"  type = "number" value = 2></input>
+      rows:<input id = "rowsInput"  type = "number" value = 2></input>
+      margin:<input id = "marginInput"  type = "number" value = 5></input>
+      dpi:<input id = "dpiInput"  type = "number" value = 300></input>
+      file: <input id = "fileInput" type = "file">
+      <a id="downloadLink" download="YourFileName.jpg">Download as image</a>
+    </div>
+    <div id = "imagesDiv"></image>
+  </body>
+</html>

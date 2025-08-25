@@ -1,0 +1,17 @@
+body{
+  overflow: scroll;
+  padding:0;
+}
+
+div{
+  margin:0;
+  padding:0;
+}
+
+#imagesDiv{
+  overflow: scroll;
+}
+
+canvas{
+  border: 2px solid black;
+}
